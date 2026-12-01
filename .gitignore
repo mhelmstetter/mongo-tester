@@ -1,0 +1,6 @@
+target/
+bin/original-*.jar
+.classpath
+.project
+.settings/
+pom-old.xml

@@ -15,10 +15,10 @@
   </appender>
 
   <logger name="com.mongodb.tester" level="DEBUG" />
-  <logger name="com.mongodb.driver" level="WARN"/>
+  <logger name="com.mongodb" level="DEBUG"/>
 
   
-  <root level="WARN">
+  <root level="TRACE">
     <appender-ref ref="STDOUT"/>
   </root>
 </configuration>
